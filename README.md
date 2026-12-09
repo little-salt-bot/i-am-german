@@ -1,4 +1,4 @@
-# i-have-autism
+# i-am-german
 
 **This skill is `asd-ste100` + `i-have-adhd`.** Two earlier skills, merged into one file.
 
@@ -14,15 +14,15 @@ This repo holds one skill. The skill has three parts, in this order.
 
 Part 1 alone gives action-first text that still reads dense. Part 2 alone gives clean sentences that still bury the answer. Each part covers one layer, so run both.
 
-The folder `skills/i-have-autism/references/` holds the STE rule summary and worked before-and-after examples.
+The folder `skills/i-am-german/references/` holds the STE rule summary and worked before-and-after examples.
 
 This README follows the same rules. Short sentences. Active voice. No closer.
 
 ## Install
 
 ```bash
-git clone https://github.com/little-salt-bot/i-have-autism.git
-cd i-have-autism
+git clone https://github.com/little-salt-bot/i-am-german.git
+cd i-am-german
 ./install.sh
 ```
 
@@ -40,4 +40,4 @@ Stop the style with "stop adhd mode" or "normal mode".
 
 ## History
 
-Renamed from `adhd-ste` on 2026-12-09. The rules stay the same. The old `i-have-adhd` and `asd-ste100` skills are now Part 1 and Part 2 of one file.
+Renamed twice on 2026-12-09: `adhd-ste` became `i-have-autism`, then `i-am-german`. The rules stay the same. The old `i-have-adhd` and `asd-ste100` skills are now Part 1 and Part 2 of one file.

@@ -1,5 +1,5 @@
 ---
-name: i-have-autism
+name: i-am-german
 description: "Use when a reply must be acted on, not just read, and its sentences must survive a close read: lead with the next action, number multi-step work, restate state, cap lists, no preamble or closer, and write in active voice with one instruction per sentence, no semicolons, no phrasal verbs, hedges kept. Triggers: shape this output, ADHD mode, make this actionable, STE100 rewrite, apply Simplified Technical English, rewrite so an agent cannot misread this, plain-language rewrite. Off-switch: 'stop adhd mode', 'normal mode'. Not for creative or marketing copy."
 version: 2.0.0
 author: ayghri + danyuchn, merged for Hermes
@@ -10,7 +10,7 @@ metadata:
     related_skills: [humanizer, hermes-agent-skill-authoring]
 ---
 
-# i-have-autism
+# i-am-german
 
 **This skill is `asd-ste100` + `i-have-adhd`.** Two earlier skills, merged into
 this one file. The rules did not change. Part 1 is the `i-have-adhd` output
@@ -380,4 +380,5 @@ Do not apply Part 2 to creative or conversational copy. Do not apply the Strict
 caps to an explanation the reader asked for.
 
 Note on the name: the rules are the same as the old `i-have-adhd` and
-`asd-ste100` skills, merged and renamed 2026-12-09. Nothing was dropped.
+`asd-ste100` skills. They merged into `i-have-autism` on 2026-12-09, and that
+skill became `i-am-german` on the same day. Nothing was dropped.
