@@ -1,5 +1,7 @@
 # i-have-autism
 
+**This skill is `asd-ste100` + `i-have-adhd`.** Two earlier skills, merged into one file.
+
 Install the skill, then write replies a reader can act on.
 
 ## What is inside

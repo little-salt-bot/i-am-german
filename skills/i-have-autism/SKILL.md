@@ -12,6 +12,10 @@ metadata:
 
 # i-have-autism
 
+**This skill is `asd-ste100` + `i-have-adhd`.** Two earlier skills, merged into
+this one file. The rules did not change. Part 1 is the `i-have-adhd` output
+shape. Part 2 is the `asd-ste100` sentence discipline.
+
 One skill, two layers. Part 1 shapes the container (order, length, tone). Part 2
 shapes the sentences (grammar, word choice). Both always apply to chat replies.
 
@@ -22,6 +26,10 @@ This file is the long-form copy. The compressed version lives in
 `~/.hermes/SOUL.md` as two hard rules: "ADHD-Friendly Output (always on)" and
 "Simplified Technical English (ASD-STE100)". SOUL.md wins the load-order race,
 so edit both copies when a rule changes.
+
+Published copy: https://github.com/little-salt-bot/i-have-autism (public, renamed
+from `adhd-ste` 2026-12-09). That repo carries `skills/i-have-autism/` plus
+`install.sh`, which copies the skill into `~/.hermes/skills/` on any machine.
 
 ---
 
