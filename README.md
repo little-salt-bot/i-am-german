@@ -41,7 +41,7 @@ OpenCode loads the skill from the repo's HTTP catalog. Add the raw GitHub base U
 }
 ```
 
-The catalog is `skills/index.json`. Do not edit it by hand. After you change the skill, run `node scripts/build-index.mjs` and commit the result. The `version` field is a content hash, so OpenCode refreshes its cache only when the skill changes.
+The catalog is `skills/index.json`. Do not edit it by hand. After you change the skill, run `node scripts/build-index.mjs` and commit the result. A GitHub Actions check fails when `index.json` is out of date. The `version` field is a content hash, so OpenCode refreshes its cache only when the skill changes.
 
 To use a local checkout, run `./install.sh ~/.config/opencode/skills`.
 
