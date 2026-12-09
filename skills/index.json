@@ -1,0 +1,13 @@
+{
+  "skills": [
+    {
+      "name": "i-am-german",
+      "version": "f1622a73e760",
+      "files": [
+        "SKILL.md",
+        "references/before-after.md",
+        "references/writing-rules.md"
+      ]
+    }
+  ]
+}
