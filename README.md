@@ -1,6 +1,6 @@
 # i-am-german
 
-**This skill is `asd-ste100` + `i-have-adhd`.** Two earlier skills, merged into one file.
+**This skill is `asd-ste100` + `i-have-adhd`.** Part 1 is the output shape. Part 2 is the sentence discipline.
 
 Install the skill, then write replies a reader can act on.
 
@@ -34,10 +34,6 @@ A skill loads only when its description matches the request. To apply the rules 
 
 ## Use it
 
-Name the skill in the request: `i-have-autism`, or "shape this output", or "STE100 rewrite".
+Name the skill in the request: `i-am-german`, or "shape this output", or "STE100 rewrite".
 
 Stop the style with "stop adhd mode" or "normal mode".
-
-## History
-
-Renamed twice on 2026-12-09: `adhd-ste` became `i-have-autism`, then `i-am-german`. The rules stay the same. The old `i-have-adhd` and `asd-ste100` skills are now Part 1 and Part 2 of one file.
