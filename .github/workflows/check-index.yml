@@ -1,0 +1,19 @@
+name: Check skills index
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check-index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: node scripts/build-index.mjs
+      - name: Fail if skills/index.json is stale
+        run: |
+          git diff --exit-code skills/index.json || {
+            echo "::error file=skills/index.json::skills/index.json is out of date. Run 'node scripts/build-index.mjs' and commit the result."
+            exit 1
+          }

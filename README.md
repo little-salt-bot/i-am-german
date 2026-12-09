@@ -28,6 +28,23 @@ cd i-am-german
 
 The script copies the skill into `~/.hermes/skills/`. Start a new session after it runs.
 
+### OpenCode
+
+OpenCode loads the skill from the repo's HTTP catalog. Add the raw GitHub base URL to the `skills` array in `~/.config/opencode/opencode.jsonc`:
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": [
+    "https://raw.githubusercontent.com/little-salt-bot/i-am-german/main/skills/"
+  ]
+}
+```
+
+The catalog is `skills/index.json`. Do not edit it by hand. After you change the skill, run `node scripts/build-index.mjs` and commit the result. A GitHub Actions check fails when `index.json` is out of date. The `version` field is a content hash, so OpenCode refreshes its cache only when the skill changes.
+
+To use a local checkout, run `./install.sh ~/.config/opencode/skills`.
+
 ## Keep it always on
 
 A skill loads only when its description matches the request. To apply the rules to every reply, copy the two hard rules into `~/.hermes/SOUL.md`. The agent reads that file when a session starts. An edit reaches the runtime at the next session.
